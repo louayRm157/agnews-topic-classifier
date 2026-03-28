@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+artifacts/
+outputs/
+logs/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+wandb/
